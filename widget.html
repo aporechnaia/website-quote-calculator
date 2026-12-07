@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instant quote</title>
+<link rel="stylesheet" href="widget.css">
+</head>
+<body>
+<div class="qw" id="app">
+  <header class="qw-head">
+    <div class="qw-logo" id="logo"></div>
+    <div>
+      <div class="qw-title">Instant quote</div>
+      <div class="qw-sub" id="bizName"></div>
+    </div>
+  </header>
+
+  <div class="qw-grid">
+    <form class="qw-form" id="form" novalidate>
+      <label class="qw-label">Product</label>
+      <div class="qw-tabs" id="products" role="tablist"></div>
+
+      <div class="qw-row" id="sizeRow" hidden>
+        <div>
+          <label class="qw-label" for="width">Width, m</label>
+          <input class="qw-input" id="width" type="number" step="0.1" value="2">
+        </div>
+        <div>
+          <label class="qw-label" for="height">Height, m</label>
+          <input class="qw-input" id="height" type="number" step="0.1" value="1">
+        </div>
+      </div>
+
+      <label class="qw-label" for="quantity">Quantity</label>
+      <div class="qw-qty">
+        <select class="qw-input" id="quantity"></select>
+        <input class="qw-input" id="customQty" type="number" min="1" step="1" placeholder="Other" aria-label="Custom quantity">
+      </div>
+
+      <div id="options"></div>
+      <div class="qw-errors" id="errors" role="alert"></div>
+    </form>
+
+    <aside class="qw-result" aria-live="polite">
+      <div class="qw-total-label">Total incl. tax</div>
+      <div class="qw-total" id="total">—</div>
+      <div class="qw-unit" id="unit"></div>
+      <table class="qw-lines" id="lines"></table>
+      <label class="qw-label" for="customer">Your name or company (for the PDF)</label>
+      <input class="qw-input" id="customer" type="text" maxlength="60" placeholder="Optional">
+      <button class="qw-btn" id="pdfBtn" type="button">Download PDF quote</button>
+      <div class="qw-note" id="note"></div>
+    </aside>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="calc.js"></script>
+<script src="lib/jspdf.umd.min.js"></script>
+<script src="widget.js"></script>
+</body>
+</html>
