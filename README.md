@@ -39,13 +39,18 @@ Many small businesses answer "how much?" by hand. The visitor fills a form, wait
 
 ## Screenshots
 
-| Volume pricing and add-ons | Price per square meter |
-|---|---|
-| ![Business cards](screenshots/cards.png) | ![Vinyl banners](screenshots/banners.png) |
+<p align="center">
+  <img src="screenshots/cards.png" width="49%" alt="Volume pricing and add-ons">
+  <img src="screenshots/banners.png" width="49%" alt="Price per square meter">
+</p>
+<p align="center"><sub>Volume pricing and add-ons · Price per square meter</sub></p>
 
-| PDF quote | On a website | Phone |
-|---|---|---|
-| ![PDF quote](screenshots/pdf-quote.png) | ![Website](screenshots/website.png) | ![Mobile](screenshots/mobile.png) |
+<p align="center">
+  <img src="screenshots/website.png" width="56%" alt="On a website">
+  <img src="screenshots/pdf-quote.png" width="25%" alt="PDF quote">
+  <img src="screenshots/mobile.png" width="15%" alt="Phone">
+</p>
+<p align="center"><sub>On a website · PDF quote · Phone</sub></p>
 
 [Sample PDF quote](screenshots/sample-quote.pdf)
 
